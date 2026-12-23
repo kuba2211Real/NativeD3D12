@@ -1,4 +1,4 @@
-# NativeD3D12
+# NativeD3D12 (UNTESTED)
 
 NativeD3D12 is an independent Linux implementation project for the Microsoft Direct3D 12 and DXGI COM APIs. The target is CachyOS/x86_64, with eventual NVIDIA, AMD, and Intel support.
 
