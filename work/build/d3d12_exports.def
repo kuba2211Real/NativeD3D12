@@ -1,0 +1,6 @@
+; File generated automatically from src/wine/d3d12.spec; do not edit!
+
+LIBRARY d3d12.dll
+
+EXPORTS
+  D3D12CreateDevice @101

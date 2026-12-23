@@ -1,0 +1,101 @@
+In file included from /usr/include/wine/windows/rpc.h:59,
+                 from /usr/include/wine/windows/windows.h:60,
+                 from /usr/include/wine/windows/d3d12.h:12,
+                 from src/abi/abi.hpp:13,
+                 from src/abi/guid_definitions.cpp:2:
+/usr/include/wine/windows/rpcasync.h:139:7: warning: declaration of ‘_RPC_ASYNC_NOTIFICATION_INFO::<unnamed struct> _RPC_ASYNC_NOTIFICATION_INFO::HWND’ changes meaning of ‘HWND’ [-Wchanges-meaning]
+  139 |     } HWND;
+      |       ^~~~
+/usr/include/wine/windows/rpcasync.h:137:9: note: used here to mean ‘typedef struct HWND__* HWND’
+  137 |         HWND hWnd;
+      |         ^~~~
+In file included from /usr/include/wine/windows/minwindef.h:260,
+                 from /usr/include/wine/windows/windef.h:24,
+                 from /usr/include/wine/windows/windows.h:38:
+/usr/include/wine/windows/windef.h:59:16: note: declared here
+   59 | DECLARE_HANDLE(HWND);
+      |                ^~~~
+/usr/include/wine/windows/winnt.h:609:65: note: in definition of macro ‘DECLARE_HANDLE’
+  609 | #define DECLARE_HANDLE(a) typedef struct a##__ { int unused; } *a
+      |                                                                 ^
+In file included from /usr/include/wine/windows/rpc.h:59,
+                 from /usr/include/wine/windows/windows.h:60,
+                 from /usr/include/wine/windows/d3d12.h:12,
+                 from src/abi/abi.hpp:13,
+                 from src/backend/vulkan_context.hpp:3,
+                 from src/backend/vulkan_context.cpp:1:
+/usr/include/wine/windows/rpcasync.h:139:7: warning: declaration of ‘_RPC_ASYNC_NOTIFICATION_INFO::<unnamed struct> _RPC_ASYNC_NOTIFICATION_INFO::HWND’ changes meaning of ‘HWND’ [-Wchanges-meaning]
+  139 |     } HWND;
+      |       ^~~~
+/usr/include/wine/windows/rpcasync.h:137:9: note: used here to mean ‘typedef struct HWND__* HWND’
+  137 |         HWND hWnd;
+      |         ^~~~
+In file included from /usr/include/wine/windows/minwindef.h:260,
+                 from /usr/include/wine/windows/windef.h:24,
+                 from /usr/include/wine/windows/windows.h:38:
+/usr/include/wine/windows/windef.h:59:16: note: declared here
+   59 | DECLARE_HANDLE(HWND);
+      |                ^~~~
+/usr/include/wine/windows/winnt.h:609:65: note: in definition of macro ‘DECLARE_HANDLE’
+  609 | #define DECLARE_HANDLE(a) typedef struct a##__ { int unused; } *a
+      |                                                                 ^
+In file included from /usr/include/wine/windows/rpc.h:59,
+                 from /usr/include/wine/windows/windows.h:60,
+                 from /usr/include/wine/windows/d3d12.h:12,
+                 from src/abi/abi.hpp:13,
+                 from src/dxgi/factory.cpp:1:
+/usr/include/wine/windows/rpcasync.h:139:7: warning: declaration of ‘_RPC_ASYNC_NOTIFICATION_INFO::<unnamed struct> _RPC_ASYNC_NOTIFICATION_INFO::HWND’ changes meaning of ‘HWND’ [-Wchanges-meaning]
+  139 |     } HWND;
+      |       ^~~~
+/usr/include/wine/windows/rpcasync.h:137:9: note: used here to mean ‘typedef struct HWND__* HWND’
+  137 |         HWND hWnd;
+      |         ^~~~
+In file included from /usr/include/wine/windows/minwindef.h:260,
+                 from /usr/include/wine/windows/windef.h:24,
+                 from /usr/include/wine/windows/windows.h:38:
+/usr/include/wine/windows/windef.h:59:16: note: declared here
+   59 | DECLARE_HANDLE(HWND);
+      |                ^~~~
+/usr/include/wine/windows/winnt.h:609:65: note: in definition of macro ‘DECLARE_HANDLE’
+  609 | #define DECLARE_HANDLE(a) typedef struct a##__ { int unused; } *a
+      |                                                                 ^
+In file included from /usr/include/wine/windows/rpc.h:59,
+                 from /usr/include/wine/windows/windows.h:60,
+                 from /usr/include/wine/windows/d3d12.h:12,
+                 from src/abi/abi.hpp:13,
+                 from src/dxgi/adapter.cpp:1:
+/usr/include/wine/windows/rpcasync.h:139:7: warning: declaration of ‘_RPC_ASYNC_NOTIFICATION_INFO::<unnamed struct> _RPC_ASYNC_NOTIFICATION_INFO::HWND’ changes meaning of ‘HWND’ [-Wchanges-meaning]
+  139 |     } HWND;
+      |       ^~~~
+/usr/include/wine/windows/rpcasync.h:137:9: note: used here to mean ‘typedef struct HWND__* HWND’
+  137 |         HWND hWnd;
+      |         ^~~~
+In file included from /usr/include/wine/windows/minwindef.h:260,
+                 from /usr/include/wine/windows/windef.h:24,
+                 from /usr/include/wine/windows/windows.h:38:
+/usr/include/wine/windows/windef.h:59:16: note: declared here
+   59 | DECLARE_HANDLE(HWND);
+      |                ^~~~
+/usr/include/wine/windows/winnt.h:609:65: note: in definition of macro ‘DECLARE_HANDLE’
+  609 | #define DECLARE_HANDLE(a) typedef struct a##__ { int unused; } *a
+      |                                                                 ^
+In file included from /usr/include/wine/windows/rpc.h:59,
+                 from /usr/include/wine/windows/windows.h:60,
+                 from /usr/include/wine/windows/d3d12.h:12,
+                 from src/abi/abi.hpp:13,
+                 from src/d3d12/device.cpp:1:
+/usr/include/wine/windows/rpcasync.h:139:7: warning: declaration of ‘_RPC_ASYNC_NOTIFICATION_INFO::<unnamed struct> _RPC_ASYNC_NOTIFICATION_INFO::HWND’ changes meaning of ‘HWND’ [-Wchanges-meaning]
+  139 |     } HWND;
+      |       ^~~~
+/usr/include/wine/windows/rpcasync.h:137:9: note: used here to mean ‘typedef struct HWND__* HWND’
+  137 |         HWND hWnd;
+      |         ^~~~
+In file included from /usr/include/wine/windows/minwindef.h:260,
+                 from /usr/include/wine/windows/windef.h:24,
+                 from /usr/include/wine/windows/windows.h:38:
+/usr/include/wine/windows/windef.h:59:16: note: declared here
+   59 | DECLARE_HANDLE(HWND);
+      |                ^~~~
+/usr/include/wine/windows/winnt.h:609:65: note: in definition of macro ‘DECLARE_HANDLE’
+  609 | #define DECLARE_HANDLE(a) typedef struct a##__ { int unused; } *a
+      |                                                                 ^

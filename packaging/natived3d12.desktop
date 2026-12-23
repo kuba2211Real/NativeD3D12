@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=NativeD3D12 Launcher
+Comment=Uruchamiaj programy Windows przez Wine
+Exec=natived3d12-launcher
+Icon=applications-games
+Terminal=false
+Categories=Game;Utility;
